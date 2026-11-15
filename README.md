@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### November 15, 2026: Text tool (V1.5.1)
+The PAINT dialog has a Text tool: single-line text with a choice of sans, serif or monospace, bold, size in mm and rotation, placed on either face and saved in the .cfs project. Text is rasterised at the separation resolution, applied in order with brush and eraser strokes, and protected from printability cleanup like other painted pixels. A live warning appears when the estimated stroke width is below 1.0 mm (0.4 nozzle) or 0.5 mm (0.2 nozzle); nothing is blocked or thickened. The STEP 3 tabs now stay above the scrolling panel.
+
 ### November 14, 2026: PAINT tab (V1.5.0)
 STEP 3 has a PAINT tab, usable once a recipe search has run. Its pen, eraser and eyedropper paint onto a separate layer over the colour separation, saved in the .cfs project and kept when the picture is separated again; painted colours join the next recipe search. FOCUS is renamed Protect colours and lives in the same tab: protected areas keep their colour weighting and are left untouched by the printability optimisation, as are painted pixels. Tool buttons carry icons.
 
