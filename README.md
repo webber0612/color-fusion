@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### November 15, 2026: insert cavities (V1.6.0)
+STEP 1 can add up to eight insert cavities for magnets, NFC/RFID tags or other items: round or square, custom sizes plus common magnet presets, with shared side and depth clearances. Cavities are dragged on the canvas with the same snapping as key holes, checked against the outline, key holes and each other, and the minimum thickness is enforced. Each cavity is a sealed void cut from the base material only; all cavity tops share one sliced layer top, so a single native pause comes right after the cavities are printed. Support is turned off in the project only when cavities exist, and the print guide lists the pause and every cavity.
+
 ### November 15, 2026: Snapping for key holes and text (V1.5.2)
 Dragging a key hole snaps it to the piece's vertical centre line, to other key holes (same height, or mirrored across the centre) and to the position closest to the outline that still keeps the full wall, so no tab is added; the snap keeps 0.15 mm in hand so rounding cannot bring the tab back. The canvas tab preview now uses the same outline test as the exported model. Text boxes in the PAINT dialog snap to the picture centre lines and to other text on the same face. Hold Alt to place freely. The text size field is labelled Font size.
 
