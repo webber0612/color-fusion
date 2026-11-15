@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### November 15, 2026: Snapping for key holes and text (V1.5.2)
+Dragging a key hole snaps it to the piece's vertical centre line, to other key holes (same height, or mirrored across the centre) and to the position closest to the outline that still keeps the full wall, so no tab is added; the snap keeps 0.15 mm in hand so rounding cannot bring the tab back. The canvas tab preview now uses the same outline test as the exported model. Text boxes in the PAINT dialog snap to the picture centre lines and to other text on the same face. Hold Alt to place freely. The text size field is labelled Font size.
+
 ### November 15, 2026: Text tool (V1.5.1)
 The PAINT dialog has a Text tool: single-line text with a choice of sans, serif or monospace, bold, size in mm and rotation, placed on either face and saved in the .cfs project. Text is rasterised at the separation resolution, applied in order with brush and eraser strokes, and protected from printability cleanup like other painted pixels. A live warning appears when the estimated stroke width is below 1.0 mm (0.4 nozzle) or 0.5 mm (0.2 nozzle); nothing is blocked or thickened. The STEP 3 tabs now stay above the scrolling panel.
 
