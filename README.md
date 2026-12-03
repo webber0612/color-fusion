@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### December 3, 2026: More animated help (V1.6.3)
+Five more “?” buttons open short looping animations: cutting along the outline and key holes, insert cavities and double-sided pieces in STEP 1, and in STEP 3 whether the clear filament takes its own slot, shown side by side with the current choice framed.
+
 ### December 3, 2026: Animated help and faster 3MF generation (V1.6.2)
 STEP 3 has a “?” beside the clear layer, face-down printing and total thickness. Hovering or clicking opens a short looping animation; the clear layer and face-down bubbles show the two choices side by side and frame the current one. Each clip is a small WebP that loads only when its bubble opens. 3MF generation is faster, and builds are hardened.
 
