@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### December 3, 2026: Animated help and faster 3MF generation (V1.6.2)
+STEP 3 has a “?” beside the clear layer, face-down printing and total thickness. Hovering or clicking opens a short looping animation; the clear layer and face-down bubbles show the two choices side by side and frame the current one. Each clip is a small WebP that loads only when its bubble opens. 3MF generation is faster, and builds are hardened.
+
 ### November 15, 2026: insert cavities (V1.6.0)
 STEP 1 can add up to eight insert cavities for magnets, NFC/RFID tags or other items: round or square, custom sizes plus common magnet presets, with shared side and depth clearances. Cavities are dragged on the canvas with the same snapping as key holes, checked against the outline, key holes and each other, and the minimum thickness is enforced. Each cavity is a sealed void cut from the base material only; all cavity tops share one sliced layer top, so a single native pause comes right after the cavities are printed. Support is turned off in the project only when cavities exist, and the print guide lists the pause and every cavity.
 
