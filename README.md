@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### December 5, 2026: White base named PLA Lite White (V1.6.4)
+The calibrated white base is now listed as Bambu Lab PLA Lite White, the filament it was measured on. Its optical data is unchanged. Projects, saved favourites and slot settings that use the old white name switch to the new one when opened.
+
 ### December 3, 2026: More animated help (V1.6.3)
 Five more “?” buttons open short looping animations: cutting along the outline and key holes, insert cavities and double-sided pieces in STEP 1, and in STEP 3 whether the clear filament takes its own slot, shown side by side with the current choice framed.
 
