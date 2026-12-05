@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### December 5, 2026: Solid colour layers face down, 3MF fixes (V1.6.5)
+The solid zone over the colour layers now also sets a line infill pattern. Face-down pieces with more colour layers than bottom shells printed the extra layers as a 100% grid; every colour layer now prints as solid lines. Pictures with deeply nested, touching or nearly straight outlines that could stop 3MF generation now build.
+
 ### December 5, 2026: White base named PLA Lite White (V1.6.4)
 The calibrated white base is now listed as Bambu Lab PLA Lite White, the filament it was measured on. Its optical data is unchanged. Projects, saved favourites and slot settings that use the old white name switch to the new one when opened.
 
