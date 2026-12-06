@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### December 6, 2026: Before-and-after pictures for separation settings (V1.6.6)
+The “?” next to each colour separation setting opens the same sample picture separated with that one setting changed: number of colours, detail, brightness, deeper shadows, colour noise, fine lines and smoothing. The current choice is framed.
+
 ### December 5, 2026: Solid colour layers face down, 3MF fixes (V1.6.5)
 The solid zone over the colour layers now also sets a line infill pattern. Face-down pieces with more colour layers than bottom shells printed the extra layers as a 100% grid; every colour layer now prints as solid lines. Pictures with deeply nested, touching or nearly straight outlines that could stop 3MF generation now build.
 
