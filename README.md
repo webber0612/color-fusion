@@ -121,6 +121,9 @@ Questions, ideas and print photos are very welcome. Open an [Issue or Discussion
 <details>
 <summary>Development notes</summary>
 
+### December 12, 2026: No missing material in exported meshes (V1.6.9)
+In rare cases the mesh written to the 3MF lost part of a large layer while the model itself was correct, leaving a hollow spot in the print. Each part is now checked against the model volume before it is written; if the simplified mesh lost material, the unsimplified one is used, and if that also differs the export stops with an error instead of producing a faulty file.
+
 ### December 6, 2026: Before-and-after pictures for separation settings (V1.6.6)
 The “?” next to each colour separation setting opens the same sample picture separated with that one setting changed: number of colours, detail, brightness, deeper shadows, colour noise, fine lines and smoothing. The current choice is framed.
 
